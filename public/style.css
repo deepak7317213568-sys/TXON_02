@@ -1,0 +1,312 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f6fb;
+    color: #20243a;
+}
+
+/* Navbar */
+.navbar {
+    background: #171b35;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #8b7cff;
+}
+
+.navbar p {
+    color: #c5c7d8;
+    font-size: 13px;
+}
+
+/* Main Container */
+.container {
+    width: 84%;
+    max-width: 1250px;
+    margin: 55px auto;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.tag {
+    color: #7565e8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777d91;
+    font-size: 15px;
+}
+
+.total-card {
+    background: linear-gradient(135deg, #7465e8, #a18cff);
+    color: white;
+    padding: 24px 35px;
+    border-radius: 16px;
+    min-width: 180px;
+    box-shadow: 0 10px 25px rgba(116, 101, 232, 0.2);
+}
+
+.total-card span {
+    font-size: 13px;
+}
+
+.total-card h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+/* Content Layout */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.student-section,
+.form-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(30, 35, 70, 0.05);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2,
+.form-card h2 {
+    font-size: 21px;
+}
+
+.section-heading p,
+.form-description {
+    color: #9297a8;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.refresh-btn {
+    background: #f0efff;
+    color: #7565e8;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Student Cards */
+.student-list {
+    display: grid;
+    gap: 13px;
+}
+
+.student-card {
+    border: 1px solid #eceef4;
+    border-radius: 12px;
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(30, 35, 70, 0.07);
+    border-color: #c9c2ff;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: #eeebff;
+    color: #7565e8;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.student-info h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.student-info p {
+    color: #9297a8;
+    font-size: 12px;
+    margin-top: 4px;
+    overflow-wrap: anywhere;
+}
+
+/* Form */
+.form-card {
+    position: sticky;
+    top: 20px;
+}
+
+.form-card h2 {
+    margin-bottom: 8px;
+}
+
+#studentForm {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}
+
+#studentForm label {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 14px 0 8px;
+}
+
+#studentForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e3e5ee;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+#studentForm input:focus {
+    border-color: #7565e8;
+    box-shadow: 0 0 0 3px rgba(117, 101, 232, 0.1);
+}
+
+#studentForm button {
+    margin-top: 23px;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #7565e8;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#studentForm button:hover {
+    background: #5e4ed0;
+    transform: translateY(-2px);
+}
+
+#formStatus {
+    margin-top: 13px;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9297a8;
+    font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .container {
+        width: 90%;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card {
+        position: static;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        padding: 17px 5%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .navbar p {
+        font-size: 10px;
+        text-align: right;
+    }
+
+    .container {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .total-card {
+        width: 100%;
+    }
+
+    .student-section,
+    .form-card {
+        padding: 20px;
+    }
+
+    .section-heading h2,
+    .form-card h2 {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TXON | Student Directory</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">STUDENT<span>HUB.</span></div>
+        <p>TXON Internship · Task 02</p>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div>
+                <p class="tag">STUDENT MANAGEMENT SYSTEM</p>
+                <h1>Student Directory</h1>
+                <p class="subtitle">
+                    Manage and explore your student records in one place.
+                </p>
+            </div>
+
+            <div class="total-card">
+                <span>Total Students</span>
+                <h2 id="studentCount">0</h2>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="student-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>All Students</h2>
+                        <p>Student records and details</p>
+                    </div>
+                    <button id="refreshBtn" class="refresh-btn" type="button">
+                        ↻ Refresh
+                    </button>
+                </div>
+
+                <div id="studentList" class="student-list">
+                    <p>Loading students...</p>
+                </div>
+            </div>
+
+            <aside class="form-card">
+                <h2>Add New Student</h2>
+                <p class="form-description">
+                    Enter student details below.
+                </p>
+
+                <form id="studentForm">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter student name"
+                        required
+                    >
+
+                    <label for="course">Course</label>
+                    <input
+                        type="text"
+                        id="course"
+                        placeholder="Enter course name"
+                        required
+                    >
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter email address"
+                        required
+                    >
+
+                    <button type="submit" id="submitBtn">
+                        Add Student
+                    </button>
+
+                    <p id="formStatus" role="status"></p>
+                </form>
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 StudentHub. Built for TXON Internship Task 02.</p>
+    </footer>
+
+</body>
+</html>
